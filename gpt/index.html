@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#eef4f6" />
+    <title>Teyvat — Web Experience</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" aria-label="Scène de jeu 3D"></canvas>
+      <div id="world-transition" class="world-transition" hidden aria-hidden="true">
+        <video id="world-transition-video" muted playsinline preload="auto"></video>
+        <div class="world-transition__fallback" aria-hidden="true">
+          <div class="world-transition__clouds"></div>
+          <div class="world-transition__traveler"></div>
+          <div class="world-transition__snow"></div>
+        </div>
+        <div class="world-transition__white"></div>
+      </div>
+      <div id="loading-screen" class="loading-screen" role="status" aria-live="polite">
+        <div class="loading-mark" aria-hidden="true">✦</div>
+        <div id="loading-runes" class="loading-runes" aria-hidden="true"></div>
+        <p id="loading-tip">Les vents de Mondstadt guident les voyageurs.</p>
+        <div class="loading-progress"><i id="loading-bar"></i></div>
+        <span id="loading-value">0%</span>
+      </div>
+      <button id="play-gate" class="play-gate" type="button" hidden>
+        <span class="play-gate__mark" aria-hidden="true">✦</span>
+        <strong id="play-gate-title">Cliquer pour rejoindre</strong>
+        <small id="play-gate-copy">Plein écran · souris pour orienter la caméra</small>
+      </button>
+      <button id="audio-gate" class="audio-gate" type="button" aria-label="Ouvrir les réglages audio">
+        Audio
+      </button>
+      <div id="hud-root" class="hud-root" hidden></div>
+      <section id="quest-ending" class="quest-ending" hidden>
+        <video id="quest-ending-video" class="quest-ending__video" playsinline></video>
+        <div class="quest-ending__aurora"></div>
+        <span>Quête terminée</span>
+        <h1>Le Chant de l’Aurore Muette</h1>
+        <p>« Je ne retenais pas l’hiver. Je retenais l’aube. »</p>
+        <button id="quest-replay" type="button">Rejouer la quête</button>
+      </section>
+      <div id="debug-panel" class="debug-panel" hidden></div>
+      <div id="fatal-error" class="fatal-error" hidden></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

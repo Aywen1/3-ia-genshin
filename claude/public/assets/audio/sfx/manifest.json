@@ -1,0 +1,31 @@
+{
+  "families": {
+    "steps-snow": 10,
+    "steps-stone": 10,
+    "steps-wood": 10,
+    "steps-grass": 10,
+    "swing": 8,
+    "impact": 8,
+    "land": 8,
+    "train-door": 6,
+    "chime": 1,
+    "spell": 7,
+    "gem": 2,
+    "brake": 3,
+    "ding": 8,
+    "train-roll": 1,
+    "wind-loop": 1,
+    "fire-loop": 1,
+    "tornado-loop": 1,
+    "seelie-loop": 1,
+    "ice-slide-loop": 1
+  },
+  "loops": [
+    "train-roll",
+    "wind-loop",
+    "fire-loop",
+    "tornado-loop",
+    "seelie-loop",
+    "ice-slide-loop"
+  ]
+}

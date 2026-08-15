@@ -1,0 +1,34 @@
+{
+  "name": "teyvat-web-experience",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "check": "npm run test && npm run build"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.18.1",
+    "@babylonjs/havok": "1.3.13",
+    "@babylonjs/loaders": "9.18.1"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.4.2",
+    "@gltf-transform/core": "^4.4.2",
+    "@gltf-transform/extensions": "^4.4.2",
+    "@gltf-transform/functions": "^4.4.2",
+    "@playwright/test": "1.62.0",
+    "@types/node": "^24.0.0",
+    "meshoptimizer": "^1.2.0",
+    "sharp": "^0.35.3",
+    "tsx": "^4.20.6",
+    "typescript": "7.0.2",
+    "vite": "8.1.5",
+    "vitest": "4.1.10"
+  }
+}
